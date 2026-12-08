@@ -1,34 +1,8 @@
 {
   "source": "California Department of Tax and Fee Administration",
   "sourceUrl": "https://cdtfa.ca.gov/taxes-and-fees/liquor-licenses-for-sale.htm",
-  "updatedAt": "2026-11-18T20:35:02Z",
+  "updatedAt": "2026-12-08T02:04:53Z",
   "licenses": [
-    {
-      "county": "Kern",
-      "licenseNumber": "618921",
-      "licenseCode": "47-618921",
-      "typeCode": "47",
-      "typeName": "On-Sale General",
-      "auctionDate": "December 2, 2026",
-      "auctionTime": "10:00 AM",
-      "auctionDateTime": "2026-12-02T10:00:00-08:00",
-      "minimumBid": 25000,
-      "auctionLocation": "1800 30th Street, Suite 380, Bakersfield, CA 93301-1922",
-      "noticeUrl": "https://cdtfa.ca.gov/taxes-and-fees/Notice2-618921.pdf"
-    },
-    {
-      "county": "Kern",
-      "licenseNumber": "548972",
-      "licenseCode": "47-548972",
-      "typeCode": "47",
-      "typeName": "On-Sale General",
-      "auctionDate": "December 2, 2026",
-      "auctionTime": "11:00 AM",
-      "auctionDateTime": "2026-12-02T11:00:00-08:00",
-      "minimumBid": 25000,
-      "auctionLocation": "1800 30th Street, Suite 380, Bakersfield, CA 93301",
-      "noticeUrl": "https://cdtfa.ca.gov/taxes-and-fees/Notice2-548972.pdf"
-    },
     {
       "county": "Fresno",
       "licenseNumber": "550016",
@@ -93,6 +67,110 @@
       "minimumBid": 75000,
       "auctionLocation": "1 MacArthur Place, Suite 400, Santa Ana, CA 92707",
       "noticeUrl": "https://cdtfa.ca.gov/taxes-and-fees/Notice2-580629.pdf"
+    },
+    {
+      "county": "Santa Clara",
+      "licenseNumber": "644376",
+      "licenseCode": "47-644376",
+      "typeCode": "47",
+      "typeName": "On-Sale General",
+      "auctionDate": "January 15, 2027",
+      "auctionTime": "10:30 AM",
+      "auctionDateTime": "2027-01-15T10:30:00-08:00",
+      "minimumBid": 45000,
+      "auctionLocation": "1741 Technology Drive, Suite 100, San Jose, CA 95110",
+      "noticeUrl": "https://cdtfa.ca.gov/taxes-and-fees/Notice-644376.pdf"
+    },
+    {
+      "county": "Alameda",
+      "licenseNumber": "238447",
+      "licenseCode": "47-238447",
+      "typeCode": "47",
+      "typeName": "On-Sale General",
+      "auctionDate": "January 20, 2027",
+      "auctionTime": "10:00 AM",
+      "auctionDateTime": "2027-01-20T10:00:00-08:00",
+      "minimumBid": 20000,
+      "auctionLocation": "1515 Clay Street, Suite 303, Oakland, CA 94612",
+      "noticeUrl": "https://cdtfa.ca.gov/taxes-and-fees/Notice-238447.pdf"
+    },
+    {
+      "county": "Alameda",
+      "licenseNumber": "400415",
+      "licenseCode": "47-400415",
+      "typeCode": "47",
+      "typeName": "On-Sale General",
+      "auctionDate": "January 20, 2027",
+      "auctionTime": "10:00 AM",
+      "auctionDateTime": "2027-01-20T10:00:00-08:00",
+      "minimumBid": 20000,
+      "auctionLocation": "11515 Clay Street, Suite 303, Oakland, CA 94612",
+      "noticeUrl": "https://cdtfa.ca.gov/taxes-and-fees/Notice2-400415.pdf"
+    },
+    {
+      "county": "Alameda",
+      "licenseNumber": "622549",
+      "licenseCode": "47-622549",
+      "typeCode": "47",
+      "typeName": "On-Sale General",
+      "auctionDate": "January 20, 2027",
+      "auctionTime": "10:00 AM",
+      "auctionDateTime": "2027-01-20T10:00:00-08:00",
+      "minimumBid": 20000,
+      "auctionLocation": "1515 Clay Street, Suite 303, Oakland, CA 94612",
+      "noticeUrl": "https://cdtfa.ca.gov/taxes-and-fees/Notice2-622549.pdf"
+    },
+    {
+      "county": "Alameda",
+      "licenseNumber": "666186",
+      "licenseCode": "47-666186",
+      "typeCode": "47",
+      "typeName": "On-Sale General",
+      "auctionDate": "January 20, 2027",
+      "auctionTime": "10:00 AM",
+      "auctionDateTime": "2027-01-20T10:00:00-08:00",
+      "minimumBid": 20000,
+      "auctionLocation": "11515 Clay Street, Suite 303, Oakland, CA 94612",
+      "noticeUrl": "https://cdtfa.ca.gov/taxes-and-fees/Notice-666186.pdf"
+    },
+    {
+      "county": "Contra Costa",
+      "licenseNumber": "599230",
+      "licenseCode": "47-599230",
+      "typeCode": "47",
+      "typeName": "On-Sale General",
+      "auctionDate": "January 20, 2027",
+      "auctionTime": "10:00 AM",
+      "auctionDateTime": "2027-01-20T10:00:00-08:00",
+      "minimumBid": 22400,
+      "auctionLocation": "1515 Clay Street, Suite 303, Oakland, 94612",
+      "noticeUrl": "https://cdtfa.ca.gov/taxes-and-fees/Notice-599230.pdf"
+    },
+    {
+      "county": "Contra Costa",
+      "licenseNumber": "637399",
+      "licenseCode": "47-637399",
+      "typeCode": "47",
+      "typeName": "On-Sale General",
+      "auctionDate": "January 20, 2027",
+      "auctionTime": "10:00 AM",
+      "auctionDateTime": "2027-01-20T10:00:00-08:00",
+      "minimumBid": 22400,
+      "auctionLocation": "1515 Clay Street, Suite 303, Oakland, CA 94612",
+      "noticeUrl": "https://cdtfa.ca.gov/taxes-and-fees/Notice-637399.pdf"
+    },
+    {
+      "county": "Contra Costa",
+      "licenseNumber": "655778",
+      "licenseCode": "47-655778",
+      "typeCode": "47",
+      "typeName": "On-Sale General",
+      "auctionDate": "January 20, 2027",
+      "auctionTime": "10:00 AM",
+      "auctionDateTime": "2027-01-20T10:00:00-08:00",
+      "minimumBid": 22400,
+      "auctionLocation": "11515 Clay Street, Suite 303, Oakland, CA 94612",
+      "noticeUrl": "https://cdtfa.ca.gov/taxes-and-fees/Notice2-655778.pdf"
     }
   ]
 }
