@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:36:48Z",
+  "updatedAt": "2026-12-20T12:50:15Z",
   "sources": [
     {
       "source": "AlcoholPermit.com",
@@ -255,14 +255,14 @@
       "price": 50000,
       "privatePrice": false,
       "listedDate": null,
-      "sourceId": "34",
+      "sourceId": "32",
       "title": "California Type 47 Liquor License – Alameda County",
-      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/alameda-county-ca/type-47-id34/",
+      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/alameda-county-ca/type-47-id32/",
       "sourceListings": [
         {
           "source": "AlcoholPermit.com",
-          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/alameda-county-ca/type-47-id34/",
-          "sourceId": "34",
+          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/alameda-county-ca/type-47-id32/",
+          "sourceId": "32",
           "listedDate": null,
           "price": 50000,
           "privatePrice": false
@@ -284,14 +284,14 @@
       "price": 50000,
       "privatePrice": false,
       "listedDate": null,
-      "sourceId": "32",
+      "sourceId": "34",
       "title": "California Type 47 Liquor License – Alameda County",
-      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/alameda-county-ca/type-47-id32/",
+      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/alameda-county-ca/type-47-id34/",
       "sourceListings": [
         {
           "source": "AlcoholPermit.com",
-          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/alameda-county-ca/type-47-id32/",
-          "sourceId": "32",
+          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/alameda-county-ca/type-47-id34/",
+          "sourceId": "34",
           "listedDate": null,
           "price": 50000,
           "privatePrice": false
@@ -5665,14 +5665,14 @@
       "price": 110000,
       "privatePrice": false,
       "listedDate": null,
-      "sourceId": "50",
+      "sourceId": "56",
       "title": "California Type 47 Liquor License – Los Angeles County",
-      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id50/",
+      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id56/",
       "sourceListings": [
         {
           "source": "AlcoholPermit.com",
-          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id50/",
-          "sourceId": "50",
+          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id56/",
+          "sourceId": "56",
           "listedDate": null,
           "price": 110000,
           "privatePrice": false
@@ -5694,14 +5694,14 @@
       "price": 110000,
       "privatePrice": false,
       "listedDate": null,
-      "sourceId": "56",
+      "sourceId": "50",
       "title": "California Type 47 Liquor License – Los Angeles County",
-      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id56/",
+      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id50/",
       "sourceListings": [
         {
           "source": "AlcoholPermit.com",
-          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id56/",
-          "sourceId": "56",
+          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id50/",
+          "sourceId": "50",
           "listedDate": null,
           "price": 110000,
           "privatePrice": false
@@ -5839,14 +5839,14 @@
       "price": 130000,
       "privatePrice": false,
       "listedDate": null,
-      "sourceId": "51",
+      "sourceId": "53",
       "title": "California Type 47 Liquor License – Los Angeles County",
-      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id51/",
+      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id53/",
       "sourceListings": [
         {
           "source": "AlcoholPermit.com",
-          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id51/",
-          "sourceId": "51",
+          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id53/",
+          "sourceId": "53",
           "listedDate": null,
           "price": 130000,
           "privatePrice": false
@@ -5868,14 +5868,14 @@
       "price": 130000,
       "privatePrice": false,
       "listedDate": null,
-      "sourceId": "53",
+      "sourceId": "51",
       "title": "California Type 47 Liquor License – Los Angeles County",
-      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id53/",
+      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id51/",
       "sourceListings": [
         {
           "source": "AlcoholPermit.com",
-          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id53/",
-          "sourceId": "53",
+          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/los-angeles-county-ca/type-47-id51/",
+          "sourceId": "51",
           "listedDate": null,
           "price": 130000,
           "privatePrice": false
@@ -16392,14 +16392,14 @@
       "price": 75000,
       "privatePrice": false,
       "listedDate": null,
-      "sourceId": "113",
+      "sourceId": "112",
       "title": "California Type 47 Liquor License – Santa Clara County",
-      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/santa-clara-county-ca/type-47-id113/",
+      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/santa-clara-county-ca/type-47-id112/",
       "sourceListings": [
         {
           "source": "AlcoholPermit.com",
-          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/santa-clara-county-ca/type-47-id113/",
-          "sourceId": "113",
+          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/santa-clara-county-ca/type-47-id112/",
+          "sourceId": "112",
           "listedDate": null,
           "price": 75000,
           "privatePrice": false
@@ -16421,14 +16421,14 @@
       "price": 75000,
       "privatePrice": false,
       "listedDate": null,
-      "sourceId": "112",
+      "sourceId": "113",
       "title": "California Type 47 Liquor License – Santa Clara County",
-      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/santa-clara-county-ca/type-47-id112/",
+      "sourceUrl": "https://alcoholpermit.com/liquor-license/california/santa-clara-county-ca/type-47-id113/",
       "sourceListings": [
         {
           "source": "AlcoholPermit.com",
-          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/santa-clara-county-ca/type-47-id112/",
-          "sourceId": "112",
+          "sourceUrl": "https://alcoholpermit.com/liquor-license/california/santa-clara-county-ca/type-47-id113/",
+          "sourceId": "113",
           "listedDate": null,
           "price": 75000,
           "privatePrice": false
