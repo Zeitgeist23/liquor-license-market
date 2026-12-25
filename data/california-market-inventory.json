@@ -1,17 +1,18 @@
 {
-  "updatedAt": "2026-12-24T23:14:06Z",
+  "updatedAt": "2026-12-25T06:56:13Z",
   "sources": [
     {
       "source": "AlcoholPermit.com",
       "url": "https://alcoholpermit.com/liquor-licenses/california/",
       "count": 593,
-      "note": null
+      "note": "retrieval returned 0; retained 593 last-good records",
+      "retainedPrevious": true
     },
     {
       "source": "Liquor License Marketplace",
       "url": "https://liquorlicensemarketplace.com/california/",
       "count": 149,
-      "note": "retrieval returned 0; retained 149 last-good records",
+      "note": "sync error: HTTPSConnectionPool(host='liquorlicensemarketplace.com', port=443): Max retries exceeded with url: /california/ (Caused by ConnectTimeoutError(<HTTPSConnection(host='liquorlicensemarketplace.com', port=443) at 0x7f23356b61e0>, 'Connection to liquorlicensemarketplace.com timed out. (connect timeout=20)')); retrieval returned 0; retained 149 last-good records",
       "retainedPrevious": true
     }
   ],
