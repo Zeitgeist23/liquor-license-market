@@ -1,7 +1,7 @@
 {
   "source": "California Department of Tax and Fee Administration",
   "sourceUrl": "https://cdtfa.ca.gov/taxes-and-fees/liquor-licenses-for-sale.htm",
-  "updatedAt": "2026-12-16T08:37:17Z",
+  "updatedAt": "2026-12-31T06:28:46Z",
   "licenses": [
     {
       "county": "Santa Clara",
@@ -210,6 +210,19 @@
       "minimumBid": 55000,
       "auctionLocation": "505 North Brand Blvd. Suite 700, Glendale, CA 91203",
       "noticeUrl": "https://cdtfa.ca.gov/taxes-and-fees/Notice7-625253.pdf"
+    },
+    {
+      "county": "Solano",
+      "licenseNumber": "626948",
+      "licenseCode": "48-626948",
+      "typeCode": "48",
+      "typeName": "On-Sale General",
+      "auctionDate": "January 20, 2027",
+      "auctionTime": "10:00 AM",
+      "auctionDateTime": "2027-01-20T10:00:00-08:00",
+      "minimumBid": 26000,
+      "auctionLocation": "2480 Hilborn Road, Suite 200, Fairfield, CA 94534",
+      "noticeUrl": "https://cdtfa.ca.gov/taxes-and-fees/Notice-626948.pdf"
     },
     {
       "county": "Kern",
